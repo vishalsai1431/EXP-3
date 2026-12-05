@@ -47,8 +47,9 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ <img width="1200" height="1600" alt="cross three" src="https://github.com/user-attachments/assets/c82ed724-b0d0-4fe7-bd56-22799a4a15c1" />
+*[ <img width="1600" height="1200" alt="straight three" src="https://github.com/user-attachments/assets/046dc413-17d1-4875-b412-63030fcda336" />
  ]*
+
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
@@ -67,8 +68,9 @@ To control the status of the given lamp by using two-way switches.
 ### Circuit diagram
 
 
-*[ <img width="1600" height="1200" alt="straight three" src="https://github.com/user-attachments/assets/046dc413-17d1-4875-b412-63030fcda336" />
+*[ <img width="1200" height="1600" alt="cross three" src="https://github.com/user-attachments/assets/c82ed724-b0d0-4fe7-bd56-22799a4a15c1" />
  ]*
+
 
 **Figure 2:** Staircase wiring – cross connection
 
@@ -89,14 +91,14 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ <img width="1917" height="1075" alt="Screenshot 2026-11-20 152544" src="https://github.com/user-attachments/assets/30bee139-6d3b-4d67-a3fb-d5f878bbf737" />
+*[ <img width="1912" height="1075" alt="Screenshot 2026-11-20 152723" src="https://github.com/user-attachments/assets/39f44fda-b43b-4d25-a1ab-ce74664f2941" />
  ]*
-
+ 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ <img width="1912" height="1075" alt="Screenshot 2026-11-20 152723" src="https://github.com/user-attachments/assets/39f44fda-b43b-4d25-a1ab-ce74664f2941" />
+*[ <img width="1917" height="1075" alt="Screenshot 2026-11-20 152544" src="https://github.com/user-attachments/assets/30bee139-6d3b-4d67-a3fb-d5f878bbf737" />
  ]*
 
 **Figure 4:** Proteus simulation – cross connection
